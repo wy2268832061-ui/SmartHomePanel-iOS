@@ -1,0 +1,238 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		41CDE417B1F54A5AAAEDD934 /* AnthologyComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2493CD4EB5AF4B46AA334719; };
+		5E9B23E500834DAE9EB50005 /* AnthologyMainVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2498B9FA5A14BED910D83F2; };
+		6CC29D31C1D44B78A1200030 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A687F43CA144E68803CE43; };
+		00C759E338FF441C906A8113 /* AudioPresenceDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EA4BA76F9E74158B3E99014; };
+		9644491060D9479B998EC707 /* BacklightController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C862B4E3400D4DE9895346A9; };
+		1932E70806BD4AE69E5DE384 /* CalibrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 124A31B9B0B54138927632BD; };
+		88E95E0F5CAB42F9AE5D3253 /* CameraPresenceDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63A26605AC1A4CA1AC9FDD93; };
+		54D83C0ED8C644CF83E56C0C /* CanvasModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6C6360E87FD4A89A3458CF3; };
+		2774946642A447568285E5E1 /* CanvasViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0AFC88F48224E7B847FBDAC; };
+		53838301096D49D2A3161158 /* CanvasWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFEB14EECB9A4440BBEA5DB7; };
+		051EE97FB1EE477C8B8D0BF1 /* CircularGaugeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36DAEE5BE91D4D9BB458E746; };
+		3881E33669A24D3BBDE5B9AC /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 026E94454BF74D82A1BC4CCA; };
+		222620B376F04315B4DF3DF5 /* Device.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAC47138A54644F5B531B4E5; };
+		61AD20C3E0BF41149095179E /* DeviceCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 074E620C723C4B009841D9FE; };
+		D0330D9DEAF14A2B8AE50202 /* DevicesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86555A26A91740A6A9C1D8CB; };
+		C673768559D64B0EA97EB4CE /* HAEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = B02D4626A6E649B4A19D6151; };
+		31C56AF3D4174899939CA8AC /* HASetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E592074689EE48068D4355CC; };
+		BC4E201314184965B0928891 /* HomeAssistantService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 593EFF274F6A4BCF9A16BB7A; };
+		2FF8C8BC333C4BFCA4319416 /* HomeKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BB9C70170BA44039ECB11BB; };
+		29B7AB83AD2E4CCBB63E8142 /* LuminaComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AB14A3CC045432AA940EAD7; };
+		6225B3B01A864F3283FEA096 /* LuminaMainVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1266CD213D394342B396C8AC; };
+		9790A0AA66DE432AAFAE3280 /* MockDeviceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CE8AD5FA92F48E1BB3FD70F; };
+		9A601D95BFFF4F73A1AF664F /* NavSidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3264D7FEA2E43D588F85BDA; };
+		9651B5432BDA4FBC9E78890F /* PresenceDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E11DA97F2944F12A3C68932; };
+		703FDF93E26240B7B0AA96F2 /* ProximityDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73218E3A59FD498DB9B37EC0; };
+		0849E6725E034F11B00CE249 /* Room.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA87A9D2F4B14779A023AF79; };
+		82488C4D46F8456AACBE93B9 /* RoomPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E478193C686B485298EB5628; };
+		0AFB0557BCA3449DBED9B26D /* Scene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A69B14E64E9434AA41F1DC9; };
+		8F5E708DBA1449B09B3B765C /* SceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C42D35F0D884399B664E4BB; };
+		E922D3BE6D244E4A95B5D00F /* ScreenManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 682D0A2E27EF403681090B86; };
+		ABE282032A764386958BA4A2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1435D2C6854D47C7BFA4D6A4; };
+		B52AB6899C1649F0A3A5BE22 /* SimpleDashboardVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9254A9A6D0FE4CB5939F507F; };
+		E9F7DC1A3DE94FBBB8F3E292 /* SmartHomePanelApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46326ADD40434A9FBAD7DD6C; };
+
+		2493CD4EB5AF4B46AA334719 /* AnthologyComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/AnthologyComponents.swift"; sourceTree = "<group>"; };
+		F2498B9FA5A14BED910D83F2 /* AnthologyMainVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/AnthologyMainVC.swift"; sourceTree = "<group>"; };
+		F4A687F43CA144E68803CE43 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Models/AppConfig.swift"; sourceTree = "<group>"; };
+		0EA4BA76F9E74158B3E99014 /* AudioPresenceDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/PresenceDetection/AudioPresenceDetector.swift"; sourceTree = "<group>"; };
+		C862B4E3400D4DE9895346A9 /* BacklightController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Services/BacklightController.swift"; sourceTree = "<group>"; };
+		124A31B9B0B54138927632BD /* CalibrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/CalibrationView.swift"; sourceTree = "<group>"; };
+		63A26605AC1A4CA1AC9FDD93 /* CameraPresenceDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/PresenceDetection/CameraPresenceDetector.swift"; sourceTree = "<group>"; };
+		B6C6360E87FD4A89A3458CF3 /* CanvasModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Models/CanvasModel.swift"; sourceTree = "<group>"; };
+		D0AFC88F48224E7B847FBDAC /* CanvasViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/CanvasViewController.swift"; sourceTree = "<group>"; };
+		AFEB14EECB9A4440BBEA5DB7 /* CanvasWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/CanvasWidgetView.swift"; sourceTree = "<group>"; };
+		36DAEE5BE91D4D9BB458E746 /* CircularGaugeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/CircularGaugeView.swift"; sourceTree = "<group>"; };
+		026E94454BF74D82A1BC4CCA /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/DashboardView.swift"; sourceTree = "<group>"; };
+		AAC47138A54644F5B531B4E5 /* Device.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Models/Device.swift"; sourceTree = "<group>"; };
+		074E620C723C4B009841D9FE /* DeviceCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/DeviceCardView.swift"; sourceTree = "<group>"; };
+		86555A26A91740A6A9C1D8CB /* DevicesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/DevicesView.swift"; sourceTree = "<group>"; };
+		B02D4626A6E649B4A19D6151 /* HAEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Models/HAEntity.swift"; sourceTree = "<group>"; };
+		E592074689EE48068D4355CC /* HASetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/HASetupView.swift"; sourceTree = "<group>"; };
+		593EFF274F6A4BCF9A16BB7A /* HomeAssistantService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Services/HomeAssistantService.swift"; sourceTree = "<group>"; };
+		4BB9C70170BA44039ECB11BB /* HomeKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Services/HomeKitService.swift"; sourceTree = "<group>"; };
+		3AB14A3CC045432AA940EAD7 /* LuminaComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/LuminaComponents.swift"; sourceTree = "<group>"; };
+		1266CD213D394342B396C8AC /* LuminaMainVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/LuminaMainVC.swift"; sourceTree = "<group>"; };
+		5CE8AD5FA92F48E1BB3FD70F /* MockDeviceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Services/MockDeviceService.swift"; sourceTree = "<group>"; };
+		C3264D7FEA2E43D588F85BDA /* NavSidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/NavSidebarView.swift"; sourceTree = "<group>"; };
+		4E11DA97F2944F12A3C68932 /* PresenceDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/PresenceDetection/PresenceDetector.swift"; sourceTree = "<group>"; };
+		73218E3A59FD498DB9B37EC0 /* ProximityDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/PresenceDetection/ProximityDetector.swift"; sourceTree = "<group>"; };
+		BA87A9D2F4B14779A023AF79 /* Room.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Models/Room.swift"; sourceTree = "<group>"; };
+		E478193C686B485298EB5628 /* RoomPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/RoomPickerView.swift"; sourceTree = "<group>"; };
+		4A69B14E64E9434AA41F1DC9 /* Scene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Models/Scene.swift"; sourceTree = "<group>"; };
+		5C42D35F0D884399B664E4BB /* SceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/SceneView.swift"; sourceTree = "<group>"; };
+		682D0A2E27EF403681090B86 /* ScreenManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Services/ScreenManager.swift"; sourceTree = "<group>"; };
+		1435D2C6854D47C7BFA4D6A4 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/SettingsView.swift"; sourceTree = "<group>"; };
+		9254A9A6D0FE4CB5939F507F /* SimpleDashboardVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/Views/SimpleDashboardVC.swift"; sourceTree = "<group>"; };
+		46326ADD40434A9FBAD7DD6C /* SmartHomePanelApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/SmartHomePanel/App/SmartHomePanelApp.swift"; sourceTree = "<group>"; };
+		B53C613DF3E446E5BE2C5BB1 /* SmartHomePanel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartHomePanel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+
+		2A08FA56E6A340EAB07D5762 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6FE131F979664626ABC739A2 = {
+			isa = PBXGroup;
+			children = (
+				DF6BF283D62D4106B301BDA3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DF6BF283D62D4106B301BDA3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B53C613DF3E446E5BE2C5BB1 /* SmartHomePanel.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5DC56BD5927B4B55B1BAAFB5 /* SmartHomePanel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 29001A2849154FB5AA63B6FB;
+			buildPhases = (
+				D3E4391728E143F89531D9C5 /* Sources */,
+				2A08FA56E6A340EAB07D5762 /* Frameworks */,
+				F521FD0B97B9480FAF0CB56F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SmartHomePanel;
+			productName = SmartHomePanel;
+			productReference = B53C613DF3E446E5BE2C5BB1;
+			productType = "com.apple.product-type.application";
+		};
+		7C3D5C94C67E4E01BF0DDE5B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				ORGANIZATIONNAME = "";
+				TargetAttributes = {
+					5DC56BD5927B4B55B1BAAFB5 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = EA5E8D76E8C8464B88A62FE8;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = 6FE131F979664626ABC739A2;
+			productRefGroup = DF6BF283D62D4106B301BDA3;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5DC56BD5927B4B55B1BAAFB5,
+			);
+		};
+		F521FD0B97B9480FAF0CB56F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3E4391728E143F89531D9C5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41CDE417B1F54A5AAAEDD934 /* AnthologyComponents.swift in Sources */,
+				5E9B23E500834DAE9EB50005 /* AnthologyMainVC.swift in Sources */,
+				6CC29D31C1D44B78A1200030 /* AppConfig.swift in Sources */,
+				00C759E338FF441C906A8113 /* AudioPresenceDetector.swift in Sources */,
+				9644491060D9479B998EC707 /* BacklightController.swift in Sources */,
+				1932E70806BD4AE69E5DE384 /* CalibrationView.swift in Sources */,
+				88E95E0F5CAB42F9AE5D3253 /* CameraPresenceDetector.swift in Sources */,
+				54D83C0ED8C644CF83E56C0C /* CanvasModel.swift in Sources */,
+				2774946642A447568285E5E1 /* CanvasViewController.swift in Sources */,
+				53838301096D49D2A3161158 /* CanvasWidgetView.swift in Sources */,
+				051EE97FB1EE477C8B8D0BF1 /* CircularGaugeView.swift in Sources */,
+				3881E33669A24D3BBDE5B9AC /* DashboardView.swift in Sources */,
+				222620B376F04315B4DF3DF5 /* Device.swift in Sources */,
+				61AD20C3E0BF41149095179E /* DeviceCardView.swift in Sources */,
+				D0330D9DEAF14A2B8AE50202 /* DevicesView.swift in Sources */,
+				C673768559D64B0EA97EB4CE /* HAEntity.swift in Sources */,
+				31C56AF3D4174899939CA8AC /* HASetupView.swift in Sources */,
+				BC4E201314184965B0928891 /* HomeAssistantService.swift in Sources */,
+				2FF8C8BC333C4BFCA4319416 /* HomeKitService.swift in Sources */,
+				29B7AB83AD2E4CCBB63E8142 /* LuminaComponents.swift in Sources */,
+				6225B3B01A864F3283FEA096 /* LuminaMainVC.swift in Sources */,
+				9790A0AA66DE432AAFAE3280 /* MockDeviceService.swift in Sources */,
+				9A601D95BFFF4F73A1AF664F /* NavSidebarView.swift in Sources */,
+				9651B5432BDA4FBC9E78890F /* PresenceDetector.swift in Sources */,
+				703FDF93E26240B7B0AA96F2 /* ProximityDetector.swift in Sources */,
+				0849E6725E034F11B00CE249 /* Room.swift in Sources */,
+				82488C4D46F8456AACBE93B9 /* RoomPickerView.swift in Sources */,
+				0AFB0557BCA3449DBED9B26D /* Scene.swift in Sources */,
+				8F5E708DBA1449B09B3B765C /* SceneView.swift in Sources */,
+				E922D3BE6D244E4A95B5D00F /* ScreenManager.swift in Sources */,
+				ABE282032A764386958BA4A2 /* SettingsView.swift in Sources */,
+				B52AB6899C1649F0A3A5BE22 /* SimpleDashboardVC.swift in Sources */,
+				E9F7DC1A3DE94FBBB8F3E292 /* SmartHomePanelApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1F32C9BE62064186BE01B334 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Manual;
+				INFOPLIST_FILE = "Sources/SmartHomePanel/Resources/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.smarthome.panel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6805E839EA2C465AA6860C96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Manual;
+				INFOPLIST_FILE = "Sources/SmartHomePanel/Resources/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.smarthome.panel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EA5E8D76E8C8464B88A62FE8 /* Build configuration list for PBXProject "SmartHomePanel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F32C9BE62064186BE01B334 /* Debug */,
+				6805E839EA2C465AA6860C96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		29001A2849154FB5AA63B6FB /* Build configuration list for PBXNativeTarget "SmartHomePanel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F32C9BE62064186BE01B334 /* Debug */,
+				6805E839EA2C465AA6860C96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 7C3D5C94C67E4E01BF0DDE5B;
+}
